@@ -24,6 +24,12 @@ public class LoginPage {
         wait.clickable(loginButton).click();
     }
 
+    /**
+     * Logs into the application using the provided username and password.
+     *
+     * @param user application username
+     * @param pass application password
+     */
     public void login(String user, String pass) {
         enterUsername(user);
         enterPassword(pass);
