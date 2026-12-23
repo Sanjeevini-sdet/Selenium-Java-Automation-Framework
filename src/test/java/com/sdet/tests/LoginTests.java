@@ -5,9 +5,8 @@ import com.sdet.base.BaseTest;
 import com.sdet.pages.LoginPage;
 import com.sdet.pages.ProductsPage;
 
-
 public class LoginTests extends BaseTest {
-
+	
 	 @Test
 	    public void verifyValidLogin() {
 
